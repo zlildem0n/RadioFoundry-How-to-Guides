@@ -26,7 +26,7 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 Please allow up to 24 hours for these guides to be updated when new firmware features or trunking modes are released.
 
 * **Unsupported bands**:
-700/800 - Even though you can type it in, It might not rx on those bands.
+700/800 - Even though you can type it in, most of the time it will be deaf.
 
 ## Links
 * **[commits updates](https://github.com/RadioFoundry/RadioFoundry/commits/main/)**: This is the Radiofoundry's commits github page for every firmware update they push.
