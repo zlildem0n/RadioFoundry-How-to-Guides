@@ -1,6 +1,12 @@
 ## Notes
 * **For Conventional use the branch dropdown to switch.**
 
+* **Update Delays**:
+Please allow up to 24 hours for these guides to be updated when new firmware features or trunking modes are released.
+
+* **Unsupported bands**:
+700/800 - Even though you can type it in, Most of the time it will be deaf.
+
 # RadioFoundry Trunking Guides
 
 Step-by-step programming and troubleshooting guides for trunked radio systems on [RadioFoundry](https://radiofoundry.org) firmware.
