@@ -1,5 +1,5 @@
 ## Notes
-# For Trunking use the branch dropdown to switch.
+* **For Trunking use the branch dropdown to switch.**
 
 # RadioFoundry Conventional Programming Guides
 
