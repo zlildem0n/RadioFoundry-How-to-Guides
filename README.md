@@ -27,3 +27,18 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 
 ## Coming Soon
 * **NXDN Trunking:** System and voice-channel setup notes. Will be added once it is added to the firmware.
+
+## General Best Practices
+
+1. **Always Back Up Your Codeplug First:** Export a `.json` backup from the [RadioFoundry Web Codeplug Editor](https://radiofoundry.org) before making major changes or flashing new firmware—and keep your original factory flash backup `.zip` saved somewhere safe.
+2. **Use `RX Only` for Scanner Channels:** Check **RX Only** on any public safety, rail, aviation, marine, or commercial frequency you are not authorized to transmit on.
+3. **Keep Firmware Up to Date:** Flash the latest build via the [RadioFoundry Web Installer](https://radiofoundry.org) to pick up ongoing P25, DMR, and NXDN modem improvements.
+
+## Links
+* **[commits updates](https://github.com/RadioFoundry/RadioFoundry/commits/main/)**: This is the Radiofoundry's commits github page for every firmware update they push.
+* **[Issues/requests](https://github.com/RadioFoundry/RadioFoundry/issues)**: Here is where you can file a bug report / Request a new feature / Request a radio to be added.
+
+
+## Disclaimer & Attribution
+
+These guides are independent, community-created documentation written to help users program trunked radio systems on RadioFoundry. RadioFoundry, its firmware, name, and associated trademarks belong to The RadioFoundry Authors. All rights remain with their respective owners. Radiofoundry's Website - [RadioFoundry](https://radiofoundry.org)
