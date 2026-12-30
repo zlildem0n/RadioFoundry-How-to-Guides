@@ -1,5 +1,5 @@
 ## Notes
-* **For Conventional use the branch dropdown to switch.**
+* **For Conventional, use the branch dropdown to switch.**
 
 * **Update Delays**:
 Please allow up to 24 hours for these guides to be updated when new firmware features or trunking modes are released.
