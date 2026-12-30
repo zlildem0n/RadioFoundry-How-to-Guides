@@ -24,5 +24,3 @@ Step-by-step guides for programming **Conventional** repeaters, simplex frequenc
 ---
 
 ## Contributing & Feedback
-
-Spotted a typo, a new UI label, or a tip that helps other users? Feel free to open an **Issue** or submit a **Pull Request** in this repository.
