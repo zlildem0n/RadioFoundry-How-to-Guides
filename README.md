@@ -1,3 +1,6 @@
+## Notes
+* **For Conventional use the branch dropdown to switch.**
+
 # RadioFoundry Trunking Guides
 
 Step-by-step programming and troubleshooting guides for trunked radio systems on [RadioFoundry](https://radiofoundry.org) firmware.
