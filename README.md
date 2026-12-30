@@ -1,4 +1,6 @@
-# For Trunking use the branch dropdown to switch. 
+## Notes
+# For Trunking use the branch dropdown to switch.
+
 # RadioFoundry Conventional Programming Guides
 
 Step-by-step guides for programming **Conventional** repeaters, simplex frequencies, hotspots, and single-frequency scanner channels using the [RadioFoundry Web Codeplug Editor](https://radiofoundry.org) (tested on the **Baofeng DM-32UV** and compatible RadioFoundry targets).
