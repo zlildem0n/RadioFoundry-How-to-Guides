@@ -20,7 +20,3 @@ Step-by-step guides for programming **Conventional** repeaters, simplex frequenc
 1. **Always Back Up Your Codeplug First:** Export a `.json` backup from the [RadioFoundry Web Codeplug Editor](https://radiofoundry.org) before making major changes or flashing new firmware—and keep your original factory flash backup `.zip` saved somewhere safe.
 2. **Use `RX Only` for Scanner Channels:** Check **RX Only** on any public safety, rail, aviation, marine, or commercial frequency you are not authorized to transmit on.
 3. **Keep Firmware Up to Date:** Flash the latest build via the [RadioFoundry Web Installer](https://radiofoundry.org) to pick up ongoing P25, DMR, and NXDN modem improvements.
-
----
-
-## Contributing & Feedback
