@@ -26,7 +26,7 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 * **[DMR Capacity Max](DMR_Capacity_Max.md):** Native Tier III trunking setup for Capacity Max systems, including using Accept Invalid CRC and listen-only mode.
 
 ## Custom Trunking guides
-* **[DMR Single Site](DMR_Single_Site.md):** Is a custom Guide for the Big Shanty Repeater Group (BSRG). All rights and trademarks belong to them. 
+* **[DMR Single Site](BSRG_Guide.dm):** Is a custom Guide for the Big Shanty Repeater Group (BSRG). All rights and trademarks belong to them. 
 
 ## Coming Soon
 * **NXDN Trunking:** System and voice-channel setup notes. Will be added once it is added to the firmware.
